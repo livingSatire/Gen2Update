@@ -5,6 +5,8 @@
 
 `cd Gen2Update`
 
+`cat Gen2Update.sh`
+
 `chmod +x Gen2Update.sh`
 
 `sudo ./Gen2Update.sh`
