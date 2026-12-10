@@ -1,4 +1,5 @@
 # Gen2Update
+### Gentoo Linux updating script by livingSatire
 
 ## How to use:
 `git clone https://github.com/livingSatire/Gen2Update.git`
