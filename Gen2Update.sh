@@ -18,12 +18,15 @@ emaint -a sync
 echo "Updating Gentoo"
 emerge --ask --verbose --update --deep --changed-use --with-bdeps=y --backtrack=30 @world
 
-echo "Updating Flatpak"
-flatpak update --system -y
+read -p "Do you want to update Flatpak?" userFlatpakInput
+if [[ $userFlatpakInput = yes ]]; then
+    echo "Updating Flatpak"
+    flatpak update --system -y
 
-echo "Cleaning Up Flatpak"
-flatpak uninstall --unused
-flatpak repair
+    echo "Cleaning Up Flatpak"
+    flatpak uninstall --unused
+    flatpak repair
+fi
 
 echo "Cleaning up Gentoo with Portage"
 emerge --ask --depclean
